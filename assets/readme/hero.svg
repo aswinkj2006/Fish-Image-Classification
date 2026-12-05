@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>Fish Species Image Classification — Transfer Learning &amp; Streamlit</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071524" />
+      <stop offset="100%" stop-color="#0D2842" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#1E466E" stroke-width="2" />
+
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="286" height="36" rx="18" fill="#0F2D4A" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="143" y="24" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">11-CLASS COMPUTER VISION</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Fish Classifier</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Multi-class seafood species recognition comparing</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">custom CNNs and MobileNetV2 transfer learning.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="152" height="38" rx="10" fill="#0F2D4A" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="76" y="25" text-anchor="middle" fill="#7DD3FC">MobileNetV2</text>
+
+      <rect x="166" y="0" width="152" height="38" rx="10" fill="#0F2D4A" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="242" y="25" text-anchor="middle" fill="#FCD34D">TensorFlow</text>
+
+      <rect x="332" y="0" width="136" height="38" rx="10" fill="#0F2D4A" stroke="#10B981" stroke-width="1.5" />
+      <text x="400" y="25" text-anchor="middle" fill="#6EE7B7">Streamlit</text>
+    </g>
+  </g>
+
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="20" fill="#0B2036" stroke="#1E466E" stroke-width="2" />
+    <text x="28" y="40" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">MODEL COMPARISON &amp; INFERENCE</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#1E466E" stroke-width="1.5" />
+
+    <g transform="translate(28, 84)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">
+      <rect x="0" y="0" width="424" height="44" rx="10" fill="#102C49" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="18" y="28" fill="#F8FAFC" font-weight="600">Custom CNN vs VGG16 / ResNet50</text>
+
+      <rect x="0" y="58" width="424" height="44" rx="10" fill="#102C49" stroke="#10B981" stroke-width="1.5" />
+      <text x="18" y="86" fill="#F8FAFC" font-weight="600">MobileNetV2 &amp; EfficientNetB0</text>
+
+      <rect x="0" y="116" width="424" height="44" rx="10" fill="#102C49" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="18" y="144" fill="#F8FAFC" font-weight="600">11 Species · 4 Sample Images Included</text>
+    </g>
+
+    <line x1="0" y1="270" x2="480" y2="270" stroke="#1E466E" stroke-width="1.5" />
+    <text x="28" y="302" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">Keras 3 · TensorFlow 2.19 · Pillow</text>
+  </g>
+</svg>
